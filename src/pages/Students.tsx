@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useApp } from '../context/AppContext';
-import { Plus, Search, X, Phone, Mail, Calendar, BookOpen, ChevronDown } from 'lucide-react';
+import { Plus, Search, X, Phone, Mail, Calendar, BookOpen, Users } from 'lucide-react';
 import type { Student } from '../types';
 import { v4 as uuidv4 } from 'uuid';
 import { GRADES, AVATAR_COLORS } from '../data/sampleData';
